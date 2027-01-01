@@ -1,20 +1,17 @@
 # Urban Mobility and Economic Analysis in Latin America
 
-**Author:** [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)  
-**Professional focus:** Public & International Affairs · Business Analysis · Data Analytics  
-**Portfolio page:** [Professional Website — Projects](https://rogarzag.github.io/#projects)  
-**GitHub repository:** [latam-traffic-economic-analysis](https://github.com/rogarzag/latam-traffic-economic-analysis)  
+Across 15 Latin American cities, GDP per capita showed no clear relationship with congestion. I used Python to compare mobility indicators and identify where transport investment merits closer review.
+
+[Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
+
+<details>
+<summary>Project context and scope</summary>
+
 **Project focus:** Data Analytics · Urban Mobility · Economic Indicators · Data Integration · Exploratory Analysis  
 **Project context:** Data Analytics portfolio project  
-**Data / project coverage:** 2024 traffic and economic data across 15 cities in seven Latin American countries  
-**Professional links:** [GitHub profile](https://github.com/rogarzag) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Professional Website](https://rogarzag.github.io/)
+**Data / project coverage:** 2024 traffic and economic data across 15 cities in seven Latin American countries
 
-## Project Overview
-
-Urban mobility and economic analysis of 15 Latin American cities using Python and Pandas.
-
-Analysis of mobility, traffic congestion and economic indicators across
-15 Latin American cities during 2024.
+</details>
 
 ## Business question
 
