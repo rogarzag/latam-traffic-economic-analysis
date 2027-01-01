@@ -1,6 +1,6 @@
 # Urban Mobility and Economic Analysis in Latin America
 
-Across 15 Latin American cities, GDP per capita showed no clear relationship with congestion. I used Python to compare mobility indicators and identify where transport investment merits closer review.
+Bogotá ranked first for further transport investment review under the selected criteria. I compared **15 Latin American cities** in Python and found no clear relationship between congestion and GDP per capita. Income alone would be a poor basis for ranking cities.
 
 [Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
 
@@ -53,6 +53,7 @@ The traffic data were combined with GDP per capita and population data using cit
 Exploratory analysis was conducted with Pandas, Seaborn and Matplotlib to examine
 distributions, outliers and possible associations between urban congestion,
 economic productivity and population size.
+
 ## Visualizations
 
 ### Distribution of average congestion delay
@@ -72,6 +73,7 @@ Most cities are concentrated within an approximate GDP per capita range of USD 1
 ![Congestion and GDP per capita comparison by city](images/congestion_gdp_comparison_by_city.png)
 
 The comparison does not reveal a clear association between higher GDP per capita and higher average congestion delay.
+
 ## Key findings
 
 - No clear association was observed between higher GDP per capita and higher
@@ -120,10 +122,10 @@ Future work could include correlation tests, multivariable regression and
 additional indicators related to public transportation, road infrastructure,
 urban density and geographic distribution.
 
-## Project file
-
-[Open the complete Jupyter Notebook](latam_mobility_economy_analysis.ipynb)
-
 ## Conclusion
 
 The city-level comparison did not show a clear relationship between GDP per capita and average congestion delay. Bogotá emerged as a candidate for further transportation-investment assessment under the criteria used, but the analysis is descriptive and does not establish causality or determine investment feasibility. Additional infrastructure, public-transport, and urban-form indicators would be needed for a stronger assessment.
+
+## Project file
+
+[Open the complete Jupyter Notebook](latam_mobility_economy_analysis.ipynb)
